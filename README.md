@@ -35,7 +35,7 @@
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,bootstrap,react,firebase,nodejs,express,flask,mongodb,postgresql,mysql,sqlite,docker,git,github,postman,vscode,scikitlearn&theme=light" />
+<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,bootstrap,react,firebase,nodejs,express,flask,mongodb,postgresql,mysql,sqlite,docker,ai,git,github,postman,vscode,scikitlearn&theme=light" />
 
 </p>
 
@@ -99,13 +99,17 @@ media-rich responses and improve content completeness
 <p>
 <a href="https://github.com/sanjanapatil01/Cosmos-Connect">GitHub</a>
 </p>
- - Traditional chat systems lacked spatial interaction; developed a real-time 2D environment supporting multi-user
+
+- Traditional chat systems lacked spatial interaction; developed a real-time 2D environment supporting multi-user
 presence and proximity-based communication
 - Static communication models reduced realism; implemented dynamic chat system enabling automatic con
 nect/disconnect based on user distance
 - Multi-user synchronization caused latency issues; optimized WebSocket-based state management achieving
 ¡200ms real-time updates
+
+
 ---
+
 ### Online Gatepass Management System
 
 <p>
