@@ -21,19 +21,13 @@
 
 ---
 
-<p align="center">
-Motivated Software Engineer with a strong foundation in software development, secure coding, scalable systems, and technical troubleshooting. Experienced in building reliable, high-performance applications using modern technologies and Agile SDLC practices.
-</p>
-
----
 
 ## About Me
 
 - Bachelor of Technology in Computer Science and Business Systems  
 - CGPA: **9.2 / 10**
-- Strong in **Java, Python, Full Stack Development**
-- Focused on **Automation, System Reliability, Secure Coding**
-- Passionate about solving real-world problems through scalable software systems
+- Strong in **Java, Data Structures , Full Stack Development, System Design**
+
 
 ---
 
@@ -41,7 +35,7 @@ Motivated Software Engineer with a strong foundation in software development, se
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,bootstrap,react,firebase,nodejs,express,flask,mongodb,postgresql,sqlite,docker,git,github,postman,vscode,scikitlearn&theme=light" />
+<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,bootstrap,react,firebase,nodejs,express,flask,mongodb,postgresql,mysql,sqlite,docker,git,github,postman,vscode,scikitlearn&theme=light" />
 
 </p>
 
@@ -58,12 +52,10 @@ Motivated Software Engineer with a strong foundation in software development, se
 ## Core Competencies
 
 - Software Development Life Cycle (SDLC)
-- Agile Methodology
+- System Design
+- Low Level Design
 - CI/CD Pipelines
-- Secure Coding
-- Debugging
-- Automation
-- API Security
+
 
 
 ---
@@ -73,12 +65,14 @@ Motivated Software Engineer with a strong foundation in software development, se
 ### Junior Software Engineer Intern  
 **SuPrazo Technologies** | Aug 2025 – Feb 2026
 
-- Developed an AI-driven interview platform reducing manual effort by 90%
-- Built secure REST APIs using JWT authentication
-- Improved application reliability through debugging and troubleshooting
-- Applied automation in SDLC workflows
-- Worked in Agile cross-functional teams
-- Contributed to scalable and secure software solutions
+- Manual interview screening was slow and inconsistent; engineered an AI-driven interview platform integrating
+speech-to-text and LLM-based evaluation, reducing manual effort by 90% and supporting 100+ candidate
+sessions
+-  Fragmented hiring workflows caused inefficiencies; designed and implemented secure REST APIs with JWT
+authentication and role-based access, enabling concurrent multi-user workflows with reliable session man
+agement
+-  Static evaluation systems limited adaptability; integrated Flask-based LLM services for dynamic question gen
+eration and response analysis, improving evaluation consistency and reducing manual decision variance
 
 ---
 
@@ -91,37 +85,26 @@ Motivated Software Engineer with a strong foundation in software development, se
 <a href="https://self-chef-ai-obkq.vercel.app">Live Demo</a>
 </p>
 
-- Built scalable full-stack MERN application
-- Integrated Gemini API for dynamic recipe generation
-- Secure backend implementation
-- Dockerized deployment for scalability
+-  Users struggled with personalized meal discovery; engineered an AI-powered platform leveraging LLM APIs to
+generate dynamic recipes in ¡2 seconds, handling real-time user queries
+- Complex deployment pipelines limited scalability; architected Docker-based microservices enabling one
+command deployment and reducing environment setup time by 80%
+- Incomplete AI outputs reduced usability; integrated external APIs (TheMealDB, YouTube) to ensure consistent
+media-rich responses and improve content completeness
 
 ---
-### Movie Recommendation System
 
-<p>
-<a href="https://github.com/sanjanapatil01/movie_recommendetion">GitHub</a> |
-<a href="https://movie-recommendetion.vercel.app">Live Demo</a>
-</p>
-
-- Machine learning recommendation engine
-- Cosine similarity and vectorization
-- Flask APIs with interactive frontend
-
----
 ### Virtual Cosmos — Real-Time Virtual Environment
 
 <p>
 <a href="https://github.com/sanjanapatil01/Cosmos-Connect">GitHub</a>
 </p>
-
-- Built a **2D real-time multiplayer virtual world** using React, TypeScript, Node.js, and WebSockets  
-- Implemented **live movement synchronization** for multiple users in shared space  
-- Engineered **proximity-based chat system** using Euclidean distance detection  
-- Automatic connect/disconnect chat based on nearby users  
-- Optimized event-driven architecture for low latency communication  
-- Used HTML5 Canvas for dynamic real-time rendering  
-
+ - Traditional chat systems lacked spatial interaction; developed a real-time 2D environment supporting multi-user
+presence and proximity-based communication
+- Static communication models reduced realism; implemented dynamic chat system enabling automatic con
+nect/disconnect based on user distance
+- Multi-user synchronization caused latency issues; optimized WebSocket-based state management achieving
+¡200ms real-time updates
 ---
 ### Online Gatepass Management System
 
@@ -129,17 +112,21 @@ Motivated Software Engineer with a strong foundation in software development, se
 <a href="https://github.com/sanjanapatil01/Online-Gatepass-Management">GitHub</a>
 </p>
 
-- Secure role-based system with OTP and QR authentication
-- Optimized APIs and database performance
-- Real-time dashboards for monitoring
+- Manual gatepass workflows were prone to delays and errors; built a QR-based system enabling secure and
+automated student verification
+- Lack of coordination across stakeholders caused inefficiencies; designed a multi-role architecture supporting
+real-time approvals across 4 user roles
+- Identity verification challenges increased security risks; implemented JWT authentication and QR validation
+pipeline ensuring secure, auditable entry/exit tracking
 
 ---
 
 ## Achievements
 
-- 2nd Place — CODINGO 24 (VTU)
-- Top 10 — Debugging Competition
-- Top 20 — National-Level Hackathon
+- Selected for Amazon Summer School 2026.
+- 1st Place – TECHFEST26 VTU Coding Competition.
+- Top 20 – National-Level Hackathon.
+
 
 ---
 
